@@ -3,7 +3,7 @@
   "modelVersion": "6.0.1",
   "name": "__PROJECT__",
   "version": "1.0.0",
-  "description": "saas 统一身份平台（HarmonyOS ArkTS 版，X14 扩展槽）",
+  "description": "SaaS 多租户多应用身份平台（HarmonyOS ArkTS 版，X14 扩展槽）",
   "main": "",
   "author": "",
   "license": "UNLICENSED",

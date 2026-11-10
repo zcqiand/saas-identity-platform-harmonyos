@@ -19,7 +19,7 @@ import { RoleForm } from '../forms/RoleForms';
 struct Index {
   @State username: string = '';
   @State password: string = '';
-  @State message: string = 'saas 统一身份平台（HarmonyOS ArkTS 版）';
+  @State message: string = 'SaaS 多租户多应用身份平台（HarmonyOS ArkTS 版）';
   @State busy: boolean = false;
   @State loggedIn: boolean = false;
   @State whoamiText: string = '';
@@ -239,7 +239,7 @@ struct Index {
   build() {
     Scroll() {
       Column({ space: 12 }) {
-      Text('saas 统一身份平台')
+      Text('SaaS 多租户多应用身份平台')
         .fontSize(26)
         .fontWeight(FontWeight.Bold)
       Text('HarmonyOS ArkTS（X14 槽）')
