@@ -1,43 +1,43 @@
-# SaaS 多租户多应用身份平台（HarmonyOS ArkTS 版）
+# SaaS Multi-Tenant Multi-Application Identity Platform (HarmonyOS ArkTS Edition)
 
-简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md)
+English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
 
-SaaS 多租户多应用身份平台（HarmonyOS ArkTS 版）（`saas-identity-platform-harmonyos`）——一句话系统定位（待补）。
+SaaS multi-tenant multi-application identity platform, HarmonyOS ArkTS edition (`saas-identity-platform-harmonyos`) — one-line system positioning (TBD).
 
-本仓为《（书稿信息待补）》案例（待补）的可运行配套工程，是书稿代码块的 **source of truth**。
+This repo is the runnable companion project for the case in "(book info TBD)" (TBD), and is the **source of truth** for the book's code blocks.
 
-## 快速开始
+## Quick Start
 
 ```bash
-# 按 harmonyos 栈替换为实际命令
-npm install        # 安装依赖
-npm test           # 全量测试（无 Key / 无 Docker / 无网可跑）
-npm run dev        # 本地开发
-npm run build      # 生产构建
+# Replace with actual commands per the harmonyos stack
+npm install        # Install dependencies
+npm test           # Full test suite (runs without Key / Docker / network)
+npm run dev        # Local development
+npm run build      # Production build
 ```
 
-## 功能特性
+## Features
 
-按特性分点描述核心功能（见 `docs/functions/function-tree.md`）。
+Core features described point by point (see `docs/functions/function-tree.md`).
 
-## 技术栈
+## Tech Stack
 
-| 技术 | 版本 |
+| Tech | Version |
 | :--- | :--- |
 | __STACK_DESC_LINE__ | |
 
-> 依赖版本与 `version-lock.json` 的 `version_lock` 一致，不引入 lock 外的库。
+> Dependency versions match `version_lock` in `version-lock.json`; do not introduce libraries outside the lock.
 
-## 配套书籍及章节映射
+## Companion Book & Chapter Mapping
 
-| 章 | 主题 | 对应源文件 |
+| Chapter | Topic | Source files |
 | :--- | :--- | :--- |
-| （待补） | | |
+| (TBD) | | |
 
-## 快速链接
+## Quick Links
 
-- [CLAUDE.md](CLAUDE.md) — 开发约定与编码规范
-- [系统架构.md](docs/ARCHITECTURE.md) — 结构 / 边界 / 数据流 / 决策
-- [功能规格.md](docs/functions/function-tree.md) — 功能名称、描述与验收标准
-- [未来开发计划](PLAN.md) — 待办与迭代方向
-- [更新日志](CHANGELOG.md) — 版本变更记录
+- [CLAUDE.md](CLAUDE.md) — development conventions and coding standards
+- [Architecture](docs/ARCHITECTURE.md) — structure / boundaries / data flow / decisions
+- [Function spec](docs/functions/function-tree.md) — feature names, descriptions and acceptance criteria
+- [Future plans](PLAN.md) — backlog and iteration direction
+- [Changelog](CHANGELOG.md) — version change history
